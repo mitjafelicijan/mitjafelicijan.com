@@ -76,15 +76,3 @@ until it surrenders its mysteries to you.
 - National Award for Innovation by Chamber of Commerce and Industry of Slovenia
   for project Intelligent system management and regulation of Street Lighting,
   2010
-
-## Key responsibilities
-
-- Embedded platform development.
-- Hardware design and driver development.
-- Designing, developing and testing systems.
-- Implementation of the systems.
-- Writing and maintaining user and technical documents.
-- Development and maintenance of the project.
-- Code revision, testing and output.
-- Work on the enhancement suggested by the customers and fixes the bugs
-  reported.
